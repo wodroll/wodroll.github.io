@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wodroll.app",
+      "sha256_cert_fingerprints": [
+        "58:3E:D0:CC:70:D1:03:C8:7D:0C:8A:8D:99:FD:13:5D:E1:06:88:52:0F:60:DD:82:E4:D6:22:DA:47:29:03:42",
+        "98:15:17:D9:F4:F6:11:68:0D:15:68:4F:2F:64:D9:CE:C1:C6:60:23:59:45:E2:61:96:4D:E4:C5:A9:8E:79:02",
+        "67:B5:6C:6E:BD:68:72:EA:A7:E6:32:E6:8F:40:26:50:35:84:55:2F:DA:0E:EB:AD:E2:1F:DA:F1:41:13:40:A6",
+        "03:FB:0E:B4:79:18:12:B3:E5:39:4A:9C:8D:23:A9:5E:79:27:72:37:D3:40:90:05:2E:4D:99:7B:C0:4D:9C:B7"
+      ]
+    }
+  }
+]
